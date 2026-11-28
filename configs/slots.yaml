@@ -1,0 +1,28 @@
+slots:
+  grade:
+    patterns:
+      - "grade\\s*(\\d+)"
+    ask: "Which grade are you in?"
+
+  city_tier:
+    patterns:
+      - "tier\\s*(\\d+)"
+    ask: "Which city tier applies to you?"
+
+categories:
+  meal:
+    keywords:
+      - meal
+      - food allowance
+      - lunch
+    requires:
+      - grade
+
+  travel:
+    keywords:
+      - travel
+      - transport
+      - commute
+    requires:
+      - grade
+      - city_tier

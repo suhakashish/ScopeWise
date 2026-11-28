@@ -1,0 +1,12 @@
+
+# Every value must be measured or explicitly justified.
+gpu_watts: TODO
+cpu_watts: TODO
+kwh_price_usd: TODO
+hw_price_usd: TODO
+hw_life_hours: TODO
+utilization: TODO
+employees: TODO
+convs_per_employee_month: TODO
+monthly_infra_usd: TODO
+ingest_amortize_convs: TODO
