@@ -17,4 +17,4 @@ embedder:
   name: BAAI/bge-small-en-v1.5
 
 reranker:
-  name: cross-encoder/ms-marco-MiniLM-L-6-v2
+  name: ms-marco-MiniLM-L-12-v2

@@ -1,0 +1,6 @@
+numpy
+PyYAML
+pytest
+fastembed
+flashrank
+chromadb

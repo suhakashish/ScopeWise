@@ -1,5 +1,5 @@
 
-"""Embedding model and reranker, loaded once and shared."""
+"""ONNX-based embedding and reranking. No PyTorch required."""
 
 import hashlib
 import os
@@ -36,13 +36,13 @@ class Embedder:
         self.fake = os.environ.get("GALENT_FAKE_MODELS") == "1"
 
         if not self.fake:
-            from sentence_transformers import SentenceTransformer
+            from fastembed import TextEmbedding
 
             name = config.require(
                 config.load("models")["embedder"]["name"],
                 "models.yaml:embedder.name"
             )
-            self.model = SentenceTransformer(name)
+            self.model = TextEmbedding(model_name=name)
 
     def encode(self, texts):
         if self.fake:
@@ -51,11 +51,14 @@ class Embedder:
                 dtype="float32"
             )
 
-        return self.model.encode(
-            texts,
-            normalize_embeddings=True,
-            convert_to_numpy=True
-        ).astype("float32")
+        vectors = np.asarray(
+            list(self.model.embed(texts)),
+            dtype="float32"
+        )
+
+        # Ensure normalized vectors for cosine similarity.
+        norms = np.linalg.norm(vectors, axis=1, keepdims=True)
+        return vectors / np.maximum(norms, 1e-12)
 
 
 class Reranker:
@@ -63,13 +66,13 @@ class Reranker:
         self.fake = os.environ.get("GALENT_FAKE_MODELS") == "1"
 
         if not self.fake:
-            from sentence_transformers import CrossEncoder
+            from flashrank import Ranker
 
             name = config.require(
                 config.load("models")["reranker"]["name"],
                 "models.yaml:reranker.name"
             )
-            self.model = CrossEncoder(name)
+            self.model = Ranker(model_name=name)
 
     def score(self, query, docs):
         if self.fake:
@@ -81,12 +84,30 @@ class Reranker:
                 for doc in docs
             ]
 
-        return [
-            float(score)
-            for score in self.model.predict(
-                [(query, doc) for doc in docs]
-            )
+        if not docs:
+            return []
+
+        from flashrank import RerankRequest
+
+        passages = [
+            {"id": i, "text": doc}
+            for i, doc in enumerate(docs)
         ]
+
+        request = RerankRequest(
+            query=query,
+            passages=passages
+        )
+
+        ranked = self.model.rerank(request)
+
+        # Restore scores to the original document order.
+        scores = [0.0] * len(docs)
+
+        for item in ranked:
+            scores[int(item["id"])] = float(item["score"])
+
+        return scores
 
 
 def get_embedder():
