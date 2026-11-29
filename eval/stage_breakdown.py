@@ -45,12 +45,14 @@ def main():
     )
 
     parser.add_argument(
-        "ledger",
-        help="Path to a ScopeWise ledger CSV file."
+        "ledgers",
+        nargs="+",
+        help="Path(s) to ScopeWise ledger CSV file(s)."
     )
 
     args = parser.parse_args()
-    analyze(args.ledger)
+    for path in args.ledgers:
+        analyze(path)
 
 
 if __name__ == "__main__":
