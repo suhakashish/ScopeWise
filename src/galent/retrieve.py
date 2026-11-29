@@ -1,6 +1,8 @@
 
 """Vector search with adaptive-k and conditional reranking."""
 
+from . import config
+
 
 def search_and_rank(qvec, qtext, store, reranker, ledger, cfg):
     with ledger.timed("vector_search", watts_key="cpu_watts"):
@@ -29,7 +31,7 @@ def search_and_rank(qvec, qtext, store, reranker, ledger, cfg):
     ]
 
     if do_rerank and chunks:
-        with ledger.timed("rerank", watts_key="gpu_watts"):
+        with ledger.timed("rerank", watts_key=config.watts_key_for("reranker")):
             scores = reranker.score(
                 qtext,
                 [chunk["text"] for chunk in chunks]

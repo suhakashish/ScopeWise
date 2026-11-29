@@ -5,6 +5,7 @@ import re
 import time
 from dataclasses import dataclass, field, replace
 
+from . import config
 from .cache import SemanticCache
 from .grounding import grounded, parse_tag
 from .llm import llm
@@ -152,7 +153,7 @@ class Pipeline:
 
         qtext = self._query(msg, conv)
 
-        with L.timed("embed_query", watts_key="gpu_watts"):
+        with L.timed("embed_query", watts_key=config.watts_key_for("embedder")):
             qvec = self.emb.encode([qtext])[0]
 
         sig = conv.signature()
@@ -214,7 +215,7 @@ class Pipeline:
             behavior, text = parse_tag(small_result.text)
             tier = "small"
 
-        if behavior == "answer" and not grounded(
+            if behavior == "answer" and not grounded(
                 text, chunks, allowed
             ):
                 large_result = llm(

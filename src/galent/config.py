@@ -26,6 +26,8 @@ def load(name):
         path = ROOT / "configs" / f"{name}.yaml"
         if name == "models" and os.environ.get("GALENT_MODELS"):
             path = pathlib.Path(os.environ["GALENT_MODELS"])
+        if name == "assumptions" and os.environ.get("GALENT_ASSUMPTIONS"):
+            path = pathlib.Path(os.environ["GALENT_ASSUMPTIONS"])  # per-machine dev-wiring file
         _cache[name] = yaml.safe_load(path.read_text(encoding="utf-8"))
     return _cache[name]
 
@@ -37,3 +39,9 @@ def require(value, where):
     ):
         raise RuntimeError(f"Fill in {where} (still TODO) before running.")
     return value
+
+
+def watts_key_for(section):
+    """Return 'gpu_watts' or 'cpu_watts' based on models.yaml:<section>.device."""
+    dev = load("models").get(section, {}).get("device", "cpu")
+    return "gpu_watts" if str(dev).strip().lower() == "gpu" else "cpu_watts"

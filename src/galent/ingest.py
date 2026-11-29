@@ -5,6 +5,7 @@ import hashlib
 import re
 from pathlib import Path
 
+from . import config
 from .store import VectorStore
 
 
@@ -86,7 +87,7 @@ def build_index(policy_dir, emb, ledger):
         "".join(blob).encode()
     ).hexdigest()[:8]
 
-    with ledger.timed("embed_ingest", watts_key="gpu_watts"):
+    with ledger.timed("embed_ingest", watts_key=config.watts_key_for("embedder")):
         vectors = emb.encode([chunk["text"] for chunk in chunks])
 
     store = VectorStore()
