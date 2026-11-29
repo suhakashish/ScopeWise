@@ -8,6 +8,9 @@ import urllib.error
 from . import config
 
 
+FAKE = None  # tests and preview mode set this to callable(tier, system, messages) -> (text, in_tok, out_tok)
+
+
 @dataclass
 class LLMResult:
     text: str
@@ -24,6 +27,18 @@ def llm(messages, tier, ledger, system=None, stage="llm_generate"):
         model_cfg["id"],
         f"models.yaml:tiers.{tier}.id"
     )
+
+    if FAKE is not None:
+        with ledger.timed(stage, backend="ollama", model=model, watts_key="gpu_watts") as box:
+            text, in_tok, out_tok = FAKE(tier, system or "", messages)
+            box["in_tok"] = in_tok
+            box["out_tok"] = out_tok
+        return LLMResult(
+            text=text,
+            prompt_tokens=in_tok,
+            completion_tokens=out_tok,
+            model=model,
+        )
 
     host = config.require(
         model_cfg.get("host", "http://localhost:11434"),
@@ -57,7 +72,7 @@ def llm(messages, tier, ledger, system=None, stage="llm_generate"):
         method="POST"
     )
 
-    with ledger.timed(stage, watts_key="gpu_watts") as box:
+    with ledger.timed(stage, backend="ollama", model=model, watts_key="gpu_watts") as box:
         try:
             with urllib.request.urlopen(request, timeout=180) as response:
                 result = json.loads(response.read().decode("utf-8"))
@@ -69,10 +84,8 @@ def llm(messages, tier, ledger, system=None, stage="llm_generate"):
 
         message = result.get("message", {})
 
-        box["model"] = model
-        box["backend"] = "ollama"
-        box["in_tokens"] = result.get("prompt_eval_count", 0)
-        box["out_tokens"] = result.get("eval_count", 0)
+        box["in_tok"] = result.get("prompt_eval_count", 0)
+        box["out_tok"] = result.get("eval_count", 0)
 
     return LLMResult(
         text=message.get("content", ""),
