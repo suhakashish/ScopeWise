@@ -1,0 +1,141 @@
+company: Northwind Ltd (fictional)
+grades: [1, 2, 3, 4, 5]
+city_tiers: [1, 2, 3]
+
+facts:
+  # 1. Meals
+  - id: meal_cap_g1_3_t1
+    topic: meals
+    statement: "Daily meal allowance for Grades 1-3 in Tier 1 cities is 800 rupees."
+    value: 800
+  - id: meal_cap_g1_3_t2
+    topic: meals
+    statement: "Daily meal allowance for Grades 1-3 in Tier 2 cities is 600 rupees."
+    value: 600
+  - id: meal_cap_g1_3_t3
+    topic: meals
+    statement: "Daily meal allowance for Grades 1-3 in Tier 3 cities is 500 rupees."
+    value: 500
+  - id: meal_cap_g4_5_t1
+    topic: meals
+    statement: "Daily meal allowance for Grades 4-5 in Tier 1 cities is 1200 rupees."
+    value: 1200
+  - id: meal_cap_g4_5_t2
+    topic: meals
+    statement: "Daily meal allowance for Grades 4-5 in Tier 2 cities is 900 rupees."
+    value: 900
+  - id: meal_cap_g4_5_t3
+    topic: meals
+    statement: "Daily meal allowance for Grades 4-5 in Tier 3 cities is 700 rupees."
+    value: 700
+
+  # 2. Internet
+  - id: broadband_monthly_cap
+    topic: internet
+    statement: "Employees of all grades can claim home broadband costs up to 1000 rupees per month with a copy of the bill."
+    value: 1000
+
+  # 3. Local travel
+  - id: local_travel_g1_3_t1
+    topic: local_travel
+    statement: "Daily local cab and auto allowance for Grades 1-3 in Tier 1 cities is 450 rupees."
+    value: 450
+  - id: local_travel_g1_3_t2_3
+    topic: local_travel
+    statement: "Daily local cab and auto allowance for Grades 1-3 in Tier 2 and Tier 3 cities is 350 rupees."
+    value: 350
+  - id: local_travel_g4_5_t1
+    topic: local_travel
+    statement: "Daily local cab and auto allowance for Grades 4-5 in Tier 1 cities is 750 rupees."
+    value: 750
+  - id: local_travel_g4_5_t2_3
+    topic: local_travel
+    statement: "Daily local cab and auto allowance for Grades 4-5 in Tier 2 and Tier 3 cities is 550 rupees."
+    value: 550
+  - id: personal_vehicle_mileage
+    topic: local_travel
+    statement: "Approved personal two-wheeler mileage for local business travel is reimbursed at 14 rupees per km."
+    value: 14
+
+  # 4. Lodging
+  - id: lodging_g1_3_t1
+    topic: lodging
+    statement: "Nightly hotel lodging cap for Grades 1-3 in Tier 1 cities is 3500 rupees."
+    value: 3500
+  - id: lodging_g1_3_t2
+    topic: lodging
+    statement: "Nightly hotel lodging cap for Grades 1-3 in Tier 2 cities is 2800 rupees."
+    value: 2800
+  - id: lodging_g1_3_t3
+    topic: lodging
+    statement: "Nightly hotel lodging cap for Grades 1-3 in Tier 3 cities is 2200 rupees."
+    value: 2200
+  - id: lodging_g4_5_t1
+    topic: lodging
+    statement: "Nightly hotel lodging cap for Grades 4-5 in Tier 1 cities is 5500 rupees."
+    value: 5500
+  - id: lodging_g4_5_t2
+    topic: lodging
+    statement: "Nightly hotel lodging cap for Grades 4-5 in Tier 2 cities is 4200 rupees."
+    value: 4200
+  - id: lodging_g4_5_t3
+    topic: lodging
+    statement: "Nightly hotel lodging cap for Grades 4-5 in Tier 3 cities is 3200 rupees."
+    value: 3200
+
+  # 5. Mobile
+  - id: mobile_voice_roaming_g4_5
+    topic: mobile
+    statement: "Grades 4-5 employees on business travel can claim official voice and roaming calls up to 650 rupees per month with an itemized bill; mobile data plans are not reimbursable."
+    value: 650
+
+  # 6. Client entertainment
+  - id: client_dinner_prior_approval
+    topic: client_entertainment
+    statement: "Client dinners are claimed separately from daily meal allowance and any client dinner above 3000 rupees needs prior manager approval."
+    value: 3000
+  - id: client_entertainment_monthly_cap
+    topic: client_entertainment
+    statement: "Total client entertainment claims per employee are capped at 6000 rupees per month."
+    value: 6000
+
+  # 7. Claim deadlines and approvals
+  - id: claim_deadline_days
+    topic: claim_deadlines_approvals
+    statement: "Every expense claim must be submitted within 30 days of the expense date; late claims are rejected."
+    value: 30
+  - id: finance_approval_threshold
+    topic: claim_deadlines_approvals
+    statement: "Claims up to 5000 rupees are approved by the line manager; claims above 5000 rupees also need finance approval."
+    value: 5000
+  - id: reimbursement_payout_days
+    topic: claim_deadlines_approvals
+    statement: "Approved claims are reimbursed within 15 working days in the payroll cycle."
+    value: 15
+
+  # 8. Receipts and exceptions
+  - id: receipt_required_threshold
+    topic: receipts_exceptions
+    statement: "Itemized receipts are required for any single expense above 200 rupees."
+    value: 200
+  - id: exception_escalation_window_days
+    topic: receipts_exceptions
+    statement: "Policy exception requests for missed deadlines or lost receipts must be filed with finance within 7 days of claim rejection."
+    value: 7
+
+exceptions:
+  - "Client dinners above 3000 rupees need prior manager approval."
+  - "Mobile data plans are not reimbursable."
+  - "Late claims beyond 30 days are rejected unless a finance exception is filed within 7 days."
+
+not_covered:
+  - maternity leave
+  - stock options
+  - relocation bonus
+  - gym membership
+  - home office furniture
+
+handoff_topics:
+  - grievance about a rejected claim
+  - harassment complaint
+  - dispute over a manager rejection

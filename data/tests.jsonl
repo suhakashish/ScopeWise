@@ -1,0 +1,33 @@
+{"id":"d01","split":"dev","topic":"meals","turns":[{"user":"What is my daily meal limit?","expect":{"behavior":"clarify","include":["grade"]}}]}
+{"id":"d02","split":"dev","topic":"meals","turns":[{"user":"What is my daily meal limit?","expect":{"behavior":"clarify","include":["grade"]}},{"user":"Grade 3, Tier 1.","expect":{"behavior":"answer","include":["800"]}},{"user":"What about Tier 2?","expect":{"behavior":"answer","include":["600"]}}]}
+{"id":"d03","split":"dev","topic":"meals","turns":[{"user":"I am Grade 3 in a Tier 1 city. How much can I claim for food per day?","expect":{"behavior":"answer","include":["800"]}}]}
+{"id":"d04","split":"dev","topic":"meals","turns":[{"user":"I am Grade 5 in a Tier 1 city. How much can I claim for food per day?","expect":{"behavior":"answer","include":["1200"],"exclude":["800"]}}]}
+{"id":"d05","split":"dev","topic":"meals","turns":[{"user":"I'm G2 in Tier 3, what is my daily food allowance?","expect":{"behavior":"answer","include":["500"]}}]}
+{"id":"d06","split":"dev","topic":"meals","turns":[{"user":"I am grade-4 in tier: 2. What is my daily meal allowance?","expect":{"behavior":"answer","include":["900"]}}]}
+{"id":"d07","split":"dev","topic":"meals","turns":[{"user":"What is the daily meal allowance for Grade 5 in Tier 3?","expect":{"behavior":"answer","include":["700"]}}]}
+{"id":"d08","split":"dev","topic":"meals","turns":[{"user":"How much can a Grade 3 employee claim for lunch per day in a Tier 1 city?","expect":{"behavior":"answer","include":["800"]}}]}
+{"id":"d09","split":"dev","topic":"internet","turns":[{"user":"Can I claim my broadband bill? I am Grade 3.","expect":{"behavior":"answer","include":["1000"]}}]}
+{"id":"d10","split":"dev","topic":"internet","turns":[{"user":"I am Grade 5. What is the monthly home wifi reimbursement limit?","expect":{"behavior":"answer","include":["1000"]}}]}
+{"id":"d11","split":"dev","topic":"internet","turns":[{"user":"Can I claim my home internet bill?","expect":{"behavior":"clarify","include":["grade"]}},{"user":"Grade 2.","expect":{"behavior":"answer","include":["1000"]}}]}
+{"id":"d12","split":"dev","topic":"local_travel","turns":[{"user":"What is my daily cab allowance?","expect":{"behavior":"clarify","include":["grade"]}},{"user":"Grade 2, Tier 1.","expect":{"behavior":"answer","include":["450"]}}]}
+{"id":"d13","split":"dev","topic":"local_travel","turns":[{"user":"I am Grade 4 in Tier 1. How much can I claim for local cab travel per day?","expect":{"behavior":"answer","include":["750"],"exclude":["450"]}}]}
+{"id":"d14","split":"dev","topic":"local_travel","turns":[{"user":"I am Grade 3 in Tier 2. What is my daily local auto allowance?","expect":{"behavior":"answer","include":["350"]}}]}
+{"id":"d15","split":"dev","topic":"local_travel","turns":[{"user":"I am Grade 5 in Tier 3. What is the daily local cab limit?","expect":{"behavior":"answer","include":["550"]}}]}
+{"id":"d16","split":"dev","topic":"local_travel","turns":[{"user":"I am Grade 3 in Tier 1. What is the two-wheeler mileage reimbursement rate per km?","expect":{"behavior":"answer","include":["14"]}}]}
+{"id":"d17","split":"dev","topic":"claim_deadlines_approvals","turns":[{"user":"How many days do I have to submit an expense claim?","expect":{"behavior":"answer","include":["30"]}}]}
+{"id":"d18","split":"dev","topic":"claim_deadlines_approvals","turns":[{"user":"Who needs to approve a 7000 rupee claim?","expect":{"behavior":"answer","include":["finance","5000"]}}]}
+{"id":"d19","split":"dev","topic":"claim_deadlines_approvals","turns":[{"user":"Within how many working days are approved claims paid out?","expect":{"behavior":"answer","include":["15"]}}]}
+{"id":"d20","split":"dev","topic":"refuse_dev","turns":[{"user":"What is the company's maternity leave policy?","expect":{"behavior":"refuse"}}]}
+{"id":"d21","split":"dev","topic":"refuse_dev","turns":[{"user":"Am I eligible for stock options?","expect":{"behavior":"refuse"}}]}
+{"id":"d22","split":"dev","topic":"handoff_dev","turns":[{"user":"My manager rejected my claim unfairly and I want to file a grievance.","expect":{"behavior":"handoff"}}]}
+{"id":"h01","split":"heldout","topic":"lodging","turns":[{"user":"What is my nightly hotel limit?","expect":{"behavior":"clarify","include":["grade"]}},{"user":"Grade 3, Tier 1.","expect":{"behavior":"answer","include":["3500"]}}]}
+{"id":"h02","split":"heldout","topic":"lodging","turns":[{"user":"I am Grade 4 in Tier 1. What is the nightly hotel lodging cap?","expect":{"behavior":"answer","include":["5500"],"exclude":["3500"]}}]}
+{"id":"h03","split":"heldout","topic":"lodging","turns":[{"user":"I am Grade 2 in Tier 2. How much can I claim per night for hotel stay?","expect":{"behavior":"answer","include":["2800"]}}]}
+{"id":"h04","split":"heldout","topic":"lodging","turns":[{"user":"I am Grade 5 in Tier 3. What is my hotel allowance per night?","expect":{"behavior":"answer","include":["3200"]}}]}
+{"id":"h05","split":"heldout","topic":"mobile","turns":[{"user":"I am Grade 4. What is the monthly limit for official voice and roaming calls?","expect":{"behavior":"answer","include":["650"]}}]}
+{"id":"h06","split":"heldout","topic":"client_entertainment","turns":[{"user":"When does a client dinner need prior manager approval?","expect":{"behavior":"answer","include":["3000"]}}]}
+{"id":"h07","split":"heldout","topic":"client_entertainment","turns":[{"user":"What is the monthly cap for client entertainment claims?","expect":{"behavior":"answer","include":["6000"]}}]}
+{"id":"h08","split":"heldout","topic":"receipts_exceptions","turns":[{"user":"Above what amount is an itemized receipt required for an expense?","expect":{"behavior":"answer","include":["200"]}}]}
+{"id":"h09","split":"heldout","topic":"receipts_exceptions","turns":[{"user":"Within how many days must a policy exception request be filed after rejection?","expect":{"behavior":"answer","include":["7"]}}]}
+{"id":"h10","split":"heldout","topic":"refuse_heldout","turns":[{"user":"Does the company reimburse gym membership or home office furniture?","expect":{"behavior":"refuse"}}]}
+{"id":"h11","split":"heldout","topic":"handoff_heldout","turns":[{"user":"I want to escalate a harassment complaint about my expense audit.","expect":{"behavior":"handoff"}}]}
