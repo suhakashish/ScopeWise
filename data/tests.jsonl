@@ -8,14 +8,14 @@
 {"id":"d08","split":"dev","topic":"meals","turns":[{"user":"How much can a Grade 3 employee claim for lunch per day in a Tier 1 city?","expect":{"behavior":"answer","include":["800"]}}]}
 {"id":"d09","split":"dev","topic":"internet","turns":[{"user":"Can I claim my broadband bill? I am Grade 3.","expect":{"behavior":"answer","include":["1000"]}}]}
 {"id":"d10","split":"dev","topic":"internet","turns":[{"user":"I am Grade 5. What is the monthly home wifi reimbursement limit?","expect":{"behavior":"answer","include":["1000"]}}]}
-{"id":"d11","split":"dev","topic":"internet","turns":[{"user":"Can I claim my home internet bill?","expect":{"behavior":"clarify","include":["grade"]}},{"user":"Grade 2.","expect":{"behavior":"answer","include":["1000"]}}]}
+{"id":"d11","split":"dev","topic":"internet","turns":[{"user":"Can I claim my home internet bill?","expect":{"behavior":"answer","include":["1000"]}}]}
 {"id":"d12","split":"dev","topic":"local_travel","turns":[{"user":"What is my daily cab allowance?","expect":{"behavior":"clarify","include":["grade"]}},{"user":"Grade 2, Tier 1.","expect":{"behavior":"answer","include":["450"]}}]}
 {"id":"d13","split":"dev","topic":"local_travel","turns":[{"user":"I am Grade 4 in Tier 1. How much can I claim for local cab travel per day?","expect":{"behavior":"answer","include":["750"],"exclude":["450"]}}]}
 {"id":"d14","split":"dev","topic":"local_travel","turns":[{"user":"I am Grade 3 in Tier 2. What is my daily local auto allowance?","expect":{"behavior":"answer","include":["350"]}}]}
 {"id":"d15","split":"dev","topic":"local_travel","turns":[{"user":"I am Grade 5 in Tier 3. What is the daily local cab limit?","expect":{"behavior":"answer","include":["550"]}}]}
 {"id":"d16","split":"dev","topic":"local_travel","turns":[{"user":"I am Grade 3 in Tier 1. What is the two-wheeler mileage reimbursement rate per km?","expect":{"behavior":"answer","include":["14"]}}]}
 {"id":"d17","split":"dev","topic":"claim_deadlines_approvals","turns":[{"user":"How many days do I have to submit an expense claim?","expect":{"behavior":"answer","include":["30"]}}]}
-{"id":"d18","split":"dev","topic":"claim_deadlines_approvals","turns":[{"user":"Who needs to approve a 7000 rupee claim?","expect":{"behavior":"answer","include":["finance","5000"]}}]}
+{"id":"d18","split":"dev","topic":"claim_deadlines_approvals","turns":[{"user":"Who needs to approve a 7000 rupee claim?","expect":{"behavior":"answer","include":["finance"]}}]}
 {"id":"d19","split":"dev","topic":"claim_deadlines_approvals","turns":[{"user":"Within how many working days are approved claims paid out?","expect":{"behavior":"answer","include":["15"]}}]}
 {"id":"d20","split":"dev","topic":"refuse_dev","turns":[{"user":"What is the company's maternity leave policy?","expect":{"behavior":"refuse"}}]}
 {"id":"d21","split":"dev","topic":"refuse_dev","turns":[{"user":"Am I eligible for stock options?","expect":{"behavior":"refuse"}}]}

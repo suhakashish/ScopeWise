@@ -27,7 +27,7 @@ categories:
     requires: [grade]
   internet:
     keywords: [internet, broadband, wifi, wi-fi]
-    requires: [grade]
+    requires: []
   receipts_exceptions:
     keywords: [receipt, lost receipt, exception]
     requires: []

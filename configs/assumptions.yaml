@@ -1,12 +1,12 @@
-
-# Every value must be measured or explicitly justified.
-gpu_watts: TODO
-cpu_watts: TODO
-kwh_price_usd: TODO
-hw_price_usd: TODO
-hw_life_hours: TODO
-utilization: TODO
-employees: TODO
-convs_per_employee_month: TODO
-monthly_infra_usd: TODO
-ingest_amortize_convs: TODO
+# Labelled scenario estimates so Phases 4-6 can run without GALENT_ASSUMPTIONS or preview mode.
+# Replace gpu_watts with live `nvidia-smi --query-gpu=power.draw` readings when measuring on the target laptop.
+gpu_watts: 65                 # estimate: typical active laptop GPU load (rated/active draw varies by GPU & TGP)
+cpu_watts: 20                 # estimate: typical CPU-only compute draw on a laptop
+kwh_price_usd: 0.08           # reference estimate: ~INR 6.86-7.40/kWh residential electricity in India (~$0.074-$0.08/kWh at ~INR 93/USD)
+hw_price_usd: 1200            # estimate: mid-range developer/gaming laptop purchase price scenario in USD
+hw_life_hours: 26280          # estimate: 3-year hardware useful life (3 * 365 * 24 hours)
+utilization: 0.25             # estimate: 25% average active duty cycle across useful hardware life
+employees: 500                # estimate: 500-employee scenario from Plan Section 10
+convs_per_employee_month: 2   # estimate: 2 HR reimbursement conversations per employee per month
+monthly_infra_usd: 0          # estimate: $0 monthly cloud/server infra for purely local laptop execution
+ingest_amortize_convs: 1000   # estimate: one-time policy ingestion cost amortized across 1,000 conversations
