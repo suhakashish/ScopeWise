@@ -1,0 +1,13 @@
+# Approvals Matrix, Exception Handling, and Escalation Governance (V2)
+
+## Financial Approval Matrix and Reviewer Responsibilities
+Every expense report submitted in Northwind Ltd (`claim_deadlines_approvals` category) passes through structured authorization checks before payroll release. Line managers hold primary approval authority for compliant claims up to 5000 rupees and are expected to verify business purpose, grade and city-tier compliance, and supporting itemized receipts for any expense above 200 rupees. Any single claim whose total exceeds 5000 rupees automatically routes for secondary finance approval after line manager sign-off, ensuring dual control on higher-value travel, lodging, or client hosting submissions.
+
+## Mandatory Pre-Approval Checklist Before Spending
+Employees must secure documented prior manager approval before incurring three high-risk expense types, even if the resulting claim falls at or below 5000 rupees. First, any client dinner expected to exceed 3000 rupees requires prior manager approval and counts toward the strict 6000-rupee monthly client entertainment limit per employee. Second, inter-site personal four-wheeler travel reimbursed at 18 rupees per km requires pre-trip manager sign-off. Third, late hotel checkout capped at 25 percent of the nightly lodging limit for departures after 18:00 must be pre-approved in writing before checkout.
+
+## Submission Deadlines, Payroll SLA, and Lost-Receipt Governance
+Employees must file every expense claim within 30 days of the transaction date; submissions received after day 30 are automatically flagged as late claims and rejected at screening. Once a compliant claim clears line manager approval and any required finance review, payroll processes reimbursement within 15 working days during the regular payroll cycle. If an itemized receipt for an expense up to 500 rupees is genuinely misplaced, the employee may submit a manager-signed lost-receipt self-declaration once per calendar quarter.
+
+## Finance Exceptions and Mandatory Human Handoffs
+When a claim is rejected for missing the 30-day deadline or lacking a qualifying itemized receipt above 500 rupees, the employee may lodge a formal exception request with finance within 7 days of the rejection notice, attaching written justification and manager endorsement. By contrast, interpersonal complaints, workplace harassment reports, formal grievances about rejected claims, and contested disputes over a manager's rejection cannot be resolved through automated policy rules and must be handed off directly to HR or finance leadership for human review.

@@ -24,9 +24,9 @@ When public transit or cabs are unavailable or impractical, employees may claim 
 
 Mileage claims must record the origin, destination, business purpose, and distance in kilometers. Fuel receipts are not reimbursed separately when claiming the per-km mileage rate, as fuel and routine wear are included in the per-km rate.
 
-## Business Travel Mobile Voice and Roaming Calls
-Official voice and roaming calls (`mobile` category) incurred while on business travel are reimbursable according to employee grade:
-- Grades 1-3 employees on business travel can claim official voice and roaming calls up to 400 rupees per month with an itemized bill.
-- Grades 4-5 employees on business travel can claim official voice and roaming calls up to 650 rupees per month with an itemized bill.
+## Mobile Voice and Roaming Calls (Mobile Category)
+Official mobile voice and roaming calls (`mobile` category) incurred while away on business travel are reimbursable by employee grade (Grade 1, Grade 2, Grade 3, Grade 4, and Grade 5):
+- For official mobile voice and roaming calls, Grades 1-3 employees (Grade 1, Grade 2, Grade 3) on business travel can claim mobile calls up to 400 rupees per month with an itemized mobile bill.
+- For official mobile voice and roaming calls, Grades 4-5 employees (Grade 4, Grade 5) on business travel can claim mobile calls up to 650 rupees per month with an itemized mobile bill.
 
-Mobile data plans, international streaming add-ons, and personal call charges are not reimbursable under the mobile travel policy.
+Mobile data plans, international streaming add-ons, and personal mobile call charges are not reimbursable under the mobile travel policy.

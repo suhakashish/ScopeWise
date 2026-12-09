@@ -1,0 +1,13 @@
+# Remote Work Connectivity and IT Workspace Boundaries (V2)
+
+## Provisioned Work Hardware vs Employee Reimbursement
+Northwind Ltd provides employees with standard company-managed computing hardware and approved accessories through internal IT fulfillment rather than employee out-of-pocket expense claims. Employees must submit IT hardware tickets whenever a laptop, charger, or headset requires replacement instead of buying hardware from retail vendors and requesting reimbursement later. Unplanned retail purchases lacking written IT and finance authorization are treated as out-of-policy expenses and will be declined during claim audit.
+
+## Home Broadband Eligibility Across All Grades
+Home internet reimbursement (`internet` category) supports reliable remote connectivity for Grades 1 to 5 uniformly without city-tier differentiation. Every eligible employee may claim home broadband service charges up to 1000 rupees per month upon attaching a valid monthly billing statement from the internet service provider. Reimbursement covers recurring monthly internet bandwidth fees only and excludes installation deposits, modem purchases, router hardware upgrades, late payment fees, and cable television or entertainment streaming add-ons.
+
+## Separation Between Home Broadband and Mobile Voice Calls
+Employees must keep recurring residential broadband claims strictly separate from business-travel mobile cellular communication claims (`mobile` category). While home broadband has a uniform 1000-rupee monthly limit across all grades, official mobile voice and roaming calls during approved business travel require an itemized mobile statement and are capped at 400 rupees per month for Grades 1-3 (Grade 1, Grade 2, Grade 3) and 650 rupees per month for Grades 4-5 (Grade 4, Grade 5). Standalone mobile data packs, hotspot top-ups, and personal data plans are not reimbursable for any grade.
+
+## Household Sharing and Non-Covered Workspace Exclusions
+When two employees reside at the same residential address and share one broadband connection, only a single employee may submit the monthly invoice for up to 1000 rupees per month. All home broadband claims remain subject to the mandatory 30-day submission deadline from invoice payment and require itemized billing records since charges exceed 200 rupees. Consistent with Northwind Ltd overview exclusions, home office furniture—including desks, ergonomic chairs, lamps, and filing cabinets—along with gym memberships, relocation bonuses, maternity leave benefits, and stock options are strictly not covered under employee reimbursement policies.

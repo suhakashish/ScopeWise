@@ -1,0 +1,13 @@
+# Business Travel Itinerary, Ground Transport, and Hotel Operations Guide (V2)
+
+## Pre-Trip Travel Authorization and Itinerary Planning
+All overnight business travel away from an employee's assigned base office must be documented with an approved itinerary showing travel dates, business purpose, destination city tier, and expected lodging arrangements before departure. Employees across Grades 1 to 5 must select commercial hotel accommodations that fit within their grade and destination tier caps rather than booking luxury suites or unapproved serviced apartments. When itineraries change due to rescheduled client meetings or carrier delays, updated booking confirmations must be attached to the expense claim within the 30-day submission window.
+
+## Ground Transport, Airport Transfers, and Daily Cab Rules
+Local cab and auto-rickshaw travel during business trips is governed by the `travel` category limits and covers point-to-point transit between hotels, client offices, airports, and railway stations. For Grades 1-3, the daily local cab and auto allowance is 450 rupees in Tier 1 cities and 350 rupees in Tier 2 and Tier 3 cities. For Grades 4-5, the daily local cab and auto allowance is 750 rupees in Tier 1 cities and 550 rupees in Tier 2 and Tier 3 cities. Any single cab or auto ride exceeding 200 rupees requires an itemized receipt showing trip date, pickup and drop locations, and fare paid.
+
+## Mileage Logs and Prior Approval for Personal Vehicles
+Employees choosing to drive a personal vehicle for authorized official business rather than using local cabs must maintain a trip mileage log showing start point, destination, odometer readings or distance in kilometers, and business purpose. Approved personal two-wheeler mileage for local business travel is reimbursed at 14 rupees per km without separate fuel receipts. Approved personal four-wheeler mileage for inter-site business travel is reimbursed at 18 rupees per km and requires prior manager approval before the trip begins.
+
+## Hotel Check-In, Late Checkout, and Checkout Invoices
+Hotel lodging (`lodging` category) follows fixed nightly limits: for Grades 1-3, 3500 rupees in Tier 1, 2800 rupees in Tier 2, and 2200 rupees in Tier 3 cities; for Grades 4-5, 5500 rupees in Tier 1, 4200 rupees in Tier 2, and 3200 rupees in Tier 3 cities. Pre-approved late hotel checkout when return transport departs after 18:00 is covered up to 25 percent of the applicable nightly cap and must appear as a distinct line item on the itemized hotel checkout bill. Staying with friends or family is not covered under hotel lodging reimbursement, and personal room charges such as minibar items or spa visits are excluded.
